@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "tamilMonth": "Karthigai",
   "tamilMonthTa": "கார்த்திகை",
-  "tamilDate": 16,
-  "nakshatram": "Purva Phalguni / Pooram",
-  "nakshatramTa": "பூரம்",
-  "tithi": "Krishna Paksha Ashtami",
-  "sunrise": "07:03 AM",
-  "sunset": "04:50 PM",
+  "tamilDate": 17,
+  "nakshatram": "Uttara Phalguni / Uthiram",
+  "nakshatramTa": "உத்திரம்",
+  "tithi": "Krishna Paksha Navami",
+  "sunrise": "07:04 AM",
+  "sunset": "04:49 PM",
   "location": "Lat: 37.34, Lng: -121.89",
-  "updatedAt": "2026-12-01T08:13:26.250Z"
+  "updatedAt": "2026-12-02T07:25:14.934Z"
 }
